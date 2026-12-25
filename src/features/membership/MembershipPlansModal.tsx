@@ -227,9 +227,7 @@ export const MembershipPlansModal: React.FC<MembershipPlansModalProps> = ({
           {currentSelected && planKind(currentSelected.productId) !== 'lifetime' && (
             <p className="text-xs font-num text-o1-text text-center leading-snug">
               {currentSelected.name}. Length: 1 month.
-              {plans.priceOf(currentSelected)
-                ? ` Price: ${plans.priceOf(currentSelected)}.`
-                : ''}
+              {plans.priceOf(currentSelected) ? ` Price: ${plans.priceOf(currentSelected)}.` : ''}
             </p>
           )}
 
